@@ -22,7 +22,7 @@ int main()
             printf("Enter Celsius: ");
             scanf("%f", &value);
             result = (value * 9 / 5)+32;
-       printf("Fahrenheit = %f\n"result);
+       printf("Fahrenheit = %f\n", result);
        break;
 
         case 2:

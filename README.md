@@ -2,52 +2,53 @@ C Programming Practice
 
 Welcome to my C Programming Practice repository!
 
-This repository contains my C programming practice programs, fundamental concepts, and beginner-level projects as I continue learning programming.
+This repository contains the C programs and projects I have made while learning C programming.
 
 About Me
 
-I am a first-year B.Tech Computer Science and Engineering student, building strong programming fundamentals through practical coding and problem-solving.
+I am a first-year B.Tech Computer Science and Engineering student. I am learning programming and improving my coding skills by writing programs and making small projects.
 
 Topics Covered
 
-- C Programming Fundamentals
+- C Programming Basics
 - Variables and Data Types
 - Operators
-- Conditional Statements
-- Nested If-Else
+- Input and Output
+- If-Else Statements
+- Switch Statements
 - Loops
 - Functions
 - Recursion
 - Arrays
 - Structures
-- Input and Output
 
 Programs
 
 Basics
 
-- "basics/recursion/factorial_recursion.c" — Calculates the factorial of a non-negative integer using recursion.
+- "basics/recursion/factorial_recursion.c" – Finds the factorial of a number using recursion.
 
 Projects
 
-- "projects/student_record_system.c" — A C program to store and display student details, calculate total and average marks, and display Pass/Fail status.
-- "Electricity_Bill_Calculator.c" — Calculates electricity bills using conditional statements and slab-based billing.
+- "projects/student_record_system.c" – Stores and displays student details, calculates total and average marks, and shows Pass or Fail.
+- "projects/unit_converter.c" – Converts temperature, distance, and weight units.
+- "Electricity_Bill_Calculator.c" – Calculates electricity bills using different unit slabs.
 
 Concepts Practiced
 
 - Conditional Statements
-- If-Else and Else-If
-- Structures and Arrays
+- If-Else and Switch
 - Loops
-- Recursion
+- Functions and Recursion
+- Arrays and Structures
 - Arithmetic Operations
+- Taking User Input
 - Input Validation
-- Problem-Solving
 
 Goal
 
-To strengthen my programming fundamentals, improve problem-solving skills, and build practical projects through consistent C programming practice.
+My goal is to improve my programming skills by practising regularly and making useful projects.
 
 ---
 
-Learning step by step, building through practice.
+Learning C programming one step at a time.

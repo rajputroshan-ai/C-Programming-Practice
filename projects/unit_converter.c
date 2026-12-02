@@ -3,6 +3,7 @@
 int main()
 {
     int choice;
+    float value, result;
 
     printf("===== UNIT CONVERTER =====\n");
     printf("1. Celsius to Fahrenheit\n");
@@ -18,28 +19,48 @@ int main()
     switch(choice)
     {
         case 1:
-            printf("Celsius to Fahrenheit\n");
-            break;
+            printf("Enter Celsius: ");
+            scanf("%f", &value);
+            result = (value * 9 / 5)+32;
+       printf("Fahrenheit = %f\n"result);
+       break;
 
         case 2:
-            printf("Fahrenheit to Celsius\n");
-            break;
+            printf("Enter Fahrenheit: ");
+            scanf("%f", &value);
+           result = (value - 32) * 5 / 9;
+        printf("Celsius = %f\n", result);
+        break;
+            
 
         case 3:
-            printf("Kilometre to Metre\n");
-            break;
+            printf("Enter Kilometres: ");
+            scanf("%f", &value);
+            result = value * 1000;
+        printf("Metres = %f\n", result);
+        break;
+
 
         case 4:
-            printf("Metre to Kilometre\n");
-            break;
-
+            printf("Enter Metres: ");
+            scanf("%f", &value);
+            result = value / 1000;
+     printf("Kilometres = %f\n", result);
+     break;
         case 5:
-            printf("Kilogram to Gram\n");
-            break;
+            printf("Enter Kilograms: ");
+            scanf("%f", &value);
+            result = value * 1000;
+    printf("Grams = %f\n", result);
+    break;
 
+            
         case 6:
-            printf("Gram to Kilogram\n");
-            break;
+            printf("Enter Grams: ");
+            scanf("%f", &value);
+            result = value / 1000;
+    printf("Kilograms = %f\n", result);
+    break;
 
         default:
             printf("Invalid choice\n");

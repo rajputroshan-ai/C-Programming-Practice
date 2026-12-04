@@ -2,26 +2,43 @@ Student Record System in C
 
 About
 
-A beginner-level C program that stores and displays a student's roll number, name, and marks using a structure.
+This is a simple C program to store and display the records of three students.
+
+It takes each student's roll number, name and marks as input. It uses a structure to store student details.
+
+The program also calculates the total and average marks of all three students.
 
 Concepts Used
 
-- Structures ("struct")
-- Variables and data types
-- Input and output using "scanf()" and "printf()"
-- Character array for a name
+- Structures
+- Arrays
+- Variables and Data Types
+- For Loop
+- If-Else Statements
+- Input and Output
+- Arithmetic Operations
 
 Features
 
-- Takes a student's roll number as input
-- Accepts a name containing spaces
-- Takes marks as input
-- Displays the entered student record
+- Takes roll number as input
+- Accepts student names with spaces
+- Takes marks of three students
+- Displays all student records
+- Shows Pass or Fail status for each student
+- Calculates total marks of all students
+- Calculates the class average
+
+Pass or Fail Rule
+
+- Marks 40 or above: Pass
+- Marks below 40: Fail
 
 Testing
 
-- Tested with a roll number, a multi-word name, and marks.
-- Verified that the entered details are displayed correctly.
+- Tested with three student records.
+- Checked the total and average calculation.
+- Checked the Pass and Fail conditions.
+- Checked that names with spaces are accepted.
 
 File
 
@@ -29,4 +46,4 @@ File
 
 Learning Goal
 
-To practise C structures and basic input/output operations.
+To practise structures, arrays, loops and basic calculations in C.

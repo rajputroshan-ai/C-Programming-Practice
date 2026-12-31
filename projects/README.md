@@ -1,49 +1,15 @@
-Student Record System in C
+# C Mini Projects
 
-About
+This folder contains practical mini-projects built using C programming to apply core concepts like structures, arrays, functions, and conditional logic.
 
-This is a simple C program to store and display the records of three students.
+## Available Projects
 
-It takes each student's roll number, name and marks as input. It uses a structure to store student details.
+| Project File | Description | Key Concepts Used |
+|---|---|---|
+| [student_record_system.c](student_record_system.c) | Stores and displays records of students, calculates total/average marks, and determines Pass/Fail status | `struct`, Arrays, Loops, `if-else` |
+| [unit_converter.c](unit_converter.c) | Menu-driven converter for temperature, distance, and weight units | `switch-case`, Functions, Loops |
+| [electricity_bill_calculator.c](electricity_bill_calculator.c) | Calculates electricity bills based on progressive unit slabs with input validation | `if-else` Ladder, Arithmetic Operators |
 
-The program also calculates the total and average marks of all three students.
+## Purpose
 
-Concepts Used
-
-- Structures
-- Arrays
-- Variables and Data Types
-- For Loop
-- If-Else Statements
-- Input and Output
-- Arithmetic Operations
-
-Features
-
-- Takes roll number as input
-- Accepts student names with spaces
-- Takes marks of three students
-- Displays all student records
-- Shows Pass or Fail status for each student
-- Calculates total marks of all students
-- Calculates the class average
-
-Pass or Fail Rule
-
-- Marks 40 or above: Pass
-- Marks below 40: Fail
-
-Testing
-
-- Tested with three student records.
-- Checked the total and average calculation.
-- Checked the Pass and Fail conditions.
-- Checked that names with spaces are accepted.
-
-File
-
-"student_record_system.c"
-
-Learning Goal
-
-To practise structures, arrays, loops and basic calculations in C.
+These mini-projects focus on building real-world logic, handling user input cleanly, and structuring multi-condition programs in C.
